@@ -1,18 +1,5 @@
 [
   {
-    "id": 18688580,
-    "company_display": "Thermofisher",
-    "title": "Software Development Intern",
-    "location": "Brno, Czechia",
-    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Software-Development-Intern_R-01374040/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-29T00:00:00+00:00",
-    "date_discovered": "2026-11-29T22:18:34.716842+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18688808,
     "company_display": "Micron",
     "title": "Intern - Product Development AI",
@@ -7137,19 +7124,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18785890,
-    "company_display": "IBM",
-    "title": "Pasante de Automatizaci\u00f3n de Pruebas QA/Test Developer",
-    "location": "GUADALAJARA, MX",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149515",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-17T12:41:40.607625+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18785932,
     "company_display": "Accenture",
     "title": "Java Developer Internship Program (She/He/They)",
@@ -7328,19 +7302,6 @@
     "country": "international",
     "updated_at": "2026-12-17T00:00:00+00:00",
     "date_discovered": "2026-12-17T16:48:03.989441+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18787330,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - Product Security - 6 months, Germany",
-    "location": "Berlin, Germany; Amsterdam, North Holland, Netherlands",
-    "url": "https://careers.qualcomm.com/careers/job/446722784045",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-17T17:15:11.440578+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -7904,19 +7865,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18793084,
-    "company_display": "Activision",
-    "title": "2027 Summer Co-Ops - Data Analytics - Demonware (Vancouver)",
-    "location": "Vancouver, British Columbia, Canada",
-    "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-18T00:00:00+00:00",
-    "date_discovered": "2026-12-18T17:15:33.123796+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18793104,
     "company_display": "Motorola Solutions",
     "title": "Intern C# Developer",
@@ -8021,19 +7969,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18793479,
-    "company_display": "IBM",
-    "title": "Data Services Consultant Intern (May 2027 - 8 Months)",
-    "location": "Toronto, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148574",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-18T18:41:20.259190+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18793492,
     "company_display": "IBM",
     "title": "Salesforce & GTM Developer Intern (May 2027 - 4 Months)",
@@ -8047,15 +7982,15 @@
     "grad_window_end": null
   },
   {
-    "id": 18793505,
+    "id": 18793503,
     "company_display": "IBM",
-    "title": "Microsoft Agentic AI Engineer Intern (May 2027 - 4 Months)",
+    "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
     "location": "Toronto, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148595",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149509",
     "skill_level": "intern",
     "country": "international",
     "updated_at": null,
-    "date_discovered": "2026-12-18T18:41:21.915702+00:00",
+    "date_discovered": "2026-12-18T18:41:21.858842+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -8082,6 +8017,19 @@
     "country": "us",
     "updated_at": "2026-12-18T18:48:16.932393+00:00",
     "date_discovered": "2026-12-18T18:48:18.338217+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18793833,
+    "company_display": "IBM",
+    "title": "Customer Experience Developer Intern (May 2027 - 4 Months)",
+    "location": "Toronto, CA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149047",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-18T19:41:09.269089+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -8242,19 +8190,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18794533,
-    "company_display": "Santander",
-    "title": "2027 Data & Analytics Summer Intern",
-    "location": "Boston",
-    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-18T21:44:35.451774+00:00",
-    "date_discovered": "2026-12-18T21:44:45.123500+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18795135,
     "company_display": "IBM",
     "title": "Intern Applied AI Specialist \u2013 Cloud Full Stack Development \u2013 2027",
@@ -8290,19 +8225,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-19T00:10:30.999044+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18795979,
-    "company_display": "IBM",
-    "title": "Intern SAP AI and Process Automation Specialist \u2013 2027",
-    "location": "Bedford, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146962",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-19T03:10:29.662806+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -8398,6 +8320,32 @@
     "grad_window_end": null
   },
   {
+    "id": 18802420,
+    "company_display": "Cisco",
+    "title": "Software Engineer Intern (Backend)",
+    "location": "Krakow, Poland",
+    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-21T14:12:43.132319+00:00",
+    "date_discovered": "2026-12-21T14:13:05.053623+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18802421,
+    "company_display": "Cisco",
+    "title": "Software Engineer Intern (Frontend)",
+    "location": "Krakow, Poland",
+    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-21T14:12:43.157823+00:00",
+    "date_discovered": "2026-12-21T14:13:05.084334+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
     "id": 18802512,
     "company_display": "Motional",
     "title": "2027 Engineering Intern \u2013 MS/PhD \u2013 Infrastructure (Data Foundry)",
@@ -8420,45 +8368,6 @@
     "country": "international",
     "updated_at": "2026-12-21T14:41:27.022340+00:00",
     "date_discovered": "2026-12-21T14:42:14.146120+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18802604,
-    "company_display": "Cisco",
-    "title": "Software Engineer Intern (Backend)",
-    "location": "Krakow, Poland",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-21T00:00:00+00:00",
-    "date_discovered": "2026-12-21T14:44:06.242856+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18802605,
-    "company_display": "Cisco",
-    "title": "Software Engineer Intern (Frontend)",
-    "location": "Krakow, Poland",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-21T00:00:00+00:00",
-    "date_discovered": "2026-12-21T14:44:06.246988+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18802606,
-    "company_display": "eBay",
-    "title": "Intern SWE, Hadoop Platform",
-    "location": "Dublin, Ireland",
-    "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-21T00:00:00+00:00",
-    "date_discovered": "2026-12-21T14:44:10.965895+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -8593,19 +8502,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18803283,
-    "company_display": "Johnson Controls",
-    "title": "Controls Systems Engineer Intern",
-    "location": "New Freedom-Pennsylvania-United States of America",
-    "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-21T17:07:34.109937+00:00",
-    "date_discovered": "2026-12-21T17:10:53.274655+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18803352,
     "company_display": "Genentech",
     "title": "2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology",
@@ -8641,6 +8537,19 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-21T17:23:07.982085+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18803511,
+    "company_display": "Cisco",
+    "title": "Site Reliability Engineer I (Intern) - United States",
+    "location": "Research Triangle Park, North Carolina, USA",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T00:00:00+00:00",
+    "date_discovered": "2026-12-21T17:43:34.506911+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -8758,19 +8667,6 @@
     "country": "us",
     "updated_at": "2026-12-21T21:16:44.018395+00:00",
     "date_discovered": "2026-12-21T21:16:45.079927+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18804665,
-    "company_display": "IBM",
-    "title": "Site Reliability Engineer Professional - Internship",
-    "location": "Heredia, CR",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150085",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-21T21:41:11.236120+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -9083,19 +8979,6 @@
     "country": "us",
     "updated_at": "2026-12-22T17:46:58.662718+00:00",
     "date_discovered": "2026-12-22T17:46:58.864642+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18809257,
-    "company_display": "IBM",
-    "title": "Site Reliability Intern",
-    "location": "GUADALAJARA, MX",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-22T18:10:38.053242+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -9672,19 +9555,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18811721,
-    "company_display": "PwC",
-    "title": "Intern - Risk Services, Data & Analytics (D&A)",
-    "location": "Kuala Lumpur",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Risk-Services--Data---Analytics--D-A-_782113WD",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-23T02:17:54.221488+00:00",
-    "date_discovered": "2026-12-23T02:25:36.072070+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18811828,
     "company_display": "GM",
     "title": "2027 Summer Intern - Digital Product: Software Engineering",
@@ -9906,19 +9776,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18813377,
-    "company_display": "IBM",
-    "title": "IBM Internship Azure Cloud Developer with French or German language",
-    "location": "Brasov, RO",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150604",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-23T12:06:58.720435+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18813592,
     "company_display": "eBay",
     "title": "Intern SWE, Cloud Platform",
@@ -9928,19 +9785,6 @@
     "country": "international",
     "updated_at": "2026-12-23T00:00:00+00:00",
     "date_discovered": "2026-12-23T12:43:50.835997+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
-    "id": 18814161,
-    "company_display": "Accenture",
-    "title": "Cloud Operations & Database Administration Intern (She/He/They)",
-    "location": "Warsaw",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-23T14:41:48.271434+00:00",
-    "date_discovered": "2026-12-23T14:42:54.970804+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   },
@@ -10374,19 +10218,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18824107,
-    "company_display": "Zf",
-    "title": "Cybersecurity Intern",
-    "location": "Shanghai",
-    "url": "https://jobs.zf.com/job/Shanghai-Cybersecurity-Intern-SH-201814/1469315133/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-25T08:08:01.026701+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18824224,
     "company_display": "Bybit",
     "title": "Backend Engineering Intern - Golang/Java",
@@ -10699,19 +10530,6 @@
     "grad_window_end": null
   },
   {
-    "id": 18835896,
-    "company_display": "Intel",
-    "title": "AI Software Engineering Summer Intern",
-    "location": "USA, Arizona, Phoenix",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-28T15:44:30.495662+00:00",
-    "date_discovered": "2026-12-28T15:44:47.279570+00:00",
-    "grad_window_start": null,
-    "grad_window_end": null
-  },
-  {
     "id": 18837659,
     "company_display": "American-Homes-4-Rent",
     "title": "IT Governance, Risk, and Compliance Intern",
@@ -10799,6 +10617,214 @@
     "country": "us",
     "updated_at": "2026-12-29T01:09:23.028116+00:00",
     "date_discovered": "2026-12-29T01:10:27.974628+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18839920,
+    "company_display": "Emerson",
+    "title": "Assistant Engineer Intern - PSS - Shanghai",
+    "location": "Shanghai, China",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016162",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T00:00:00+00:00",
+    "date_discovered": "2026-12-29T07:07:27.190988+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18840431,
+    "company_display": "Infineon",
+    "title": "Internship - Full Stack Application Development",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972683488",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T10:16:32.582994+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18840432,
+    "company_display": "Infineon",
+    "title": "Internship - Data Engineering & Analytics",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972683487",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T10:16:32.604954+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18840583,
+    "company_display": "Prudential",
+    "title": "PGIM | Real Estate Private Equity Risk & Data Intern",
+    "location": "Luxembourg City, Luxembourg",
+    "url": "https://pru.wd5.myworkdayjobs.com/en-US/careers/job/Luxembourg-City-Luxembourg/PGIM---Real-Estate-Private-Equity-Risk---Data-Intern_R-125692-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T11:13:30.269264+00:00",
+    "date_discovered": "2026-12-29T11:13:37.550373+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18840714,
+    "company_display": "Fox",
+    "title": "Apprentice - AI-Enabled Software Quality & Delivery Engineering",
+    "location": "IND-KA-Bengaluru",
+    "url": "https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Apprentice---AI-Enabled-Software-Quality---Delivery-Engineering_R50034773",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T12:11:49.111522+00:00",
+    "date_discovered": "2026-12-29T12:11:49.603127+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18841025,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
+    "location": "Hod Hasharon, Haifa District, Israel",
+    "url": "https://careers.qualcomm.com/careers/job/446723031153",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T13:45:10.424592+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18841766,
+    "company_display": "Bmo",
+    "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+    "location": "Chicago, IL, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-29T16:13:39.723786+00:00",
+    "date_discovered": "2026-12-29T16:14:11.330429+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18841881,
+    "company_display": "Bmo",
+    "title": "Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T16:43:57.150409+00:00",
+    "date_discovered": "2026-12-29T16:44:27.898560+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18841883,
+    "company_display": "Bmo",
+    "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T16:43:57.178281+00:00",
+    "date_discovered": "2026-12-29T16:44:27.969952+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18842089,
+    "company_display": "Commonwealth Fusion Systems",
+    "title": "Intern - Microwave Engineer - Summer 2027",
+    "location": "Devens, MA",
+    "url": "https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T17:35:30.101454+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18842446,
+    "company_display": "Symbotic",
+    "title": "Intern- Layout Engineering",
+    "location": "USA Wilmington, MA - HQ",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-29T18:48:11.411787+00:00",
+    "date_discovered": "2026-12-29T18:48:11.906983+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18842513,
+    "company_display": "IBM",
+    "title": "Data Engineer-Data Platforms-Databricks Internships",
+    "location": "Giza, EG",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=151425",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": null,
+    "date_discovered": "2026-12-29T19:12:10.231545+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18842603,
+    "company_display": "Qualcomm",
+    "title": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+    "location": "San Diego, California, USA",
+    "url": "https://careers.qualcomm.com/careers/job/446723037891",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T19:44:11.997970+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18842716,
+    "company_display": "Teradyne",
+    "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
+    "location": "North",
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461696400/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T20:11:05.540170+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18843330,
+    "company_display": "CrowdStrike",
+    "title": "Information Security Launch Intern (Summer 2027)",
+    "location": "USA - Sunnyvale, CA",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-29T22:16:42.554339+00:00",
+    "date_discovered": "2026-12-29T22:16:43.035717+00:00",
+    "grad_window_start": null,
+    "grad_window_end": null
+  },
+  {
+    "id": 18844020,
+    "company_display": "NVIDIA",
+    "title": "Developer Relations Manager Intern, CSP Team \u2013 Summer 2027",
+    "location": "USA, CA, Santa Clara",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-30T01:09:15.375245+00:00",
+    "date_discovered": "2026-12-30T01:11:05.582788+00:00",
     "grad_window_start": null,
     "grad_window_end": null
   }
